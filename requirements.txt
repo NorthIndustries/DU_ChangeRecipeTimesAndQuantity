@@ -1,0 +1,11 @@
+# Dual Universe Recipe Time Updater
+# No external dependencies required - uses only Python standard library
+
+# Python 3.6+ required
+# Standard library modules used:
+# - os
+# - sys  
+# - re
+# - shutil
+# - datetime
+# - pathlib
